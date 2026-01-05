@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .bookmarks-link {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: all 0.3s;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .bookmarks-link:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .category {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+        }
+
+        .category-header {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            color: #333;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .link-button {
+            display: block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            text-align: center;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+        }
+
+        .link-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.5);
+        }
+
+        /* Category-specific colors */
+        .learning .link-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .lakota .link-button {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .math .link-button {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .reading .link-button {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+
+        .science .link-button {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        }
+
+        .history .link-button {
+            background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+        }
+
+        .art .link-button {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            color: #333;
+        }
+
+        .coding .link-button {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            color: #333;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .categories {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 Learning Center 🌟</h1>
+            <p class="subtitle">Choose what you want to learn today!</p>
+            <a href="chrome://bookmarks/" class="bookmarks-link">📑 View All Bookmarks</a>
+        </header>
+
+        <div class="categories">
+            <!-- Learning -->
+            <div class="category learning">
+                <div class="category-header">📚 Learning</div>
+                <div class="links">
+                    <a href="https://www.khanacademy.org/" class="link-button">Khan Academy</a>
+                    <a href="https://pbskids.org/" class="link-button">PBS Kids</a>
+                    <a href="https://www.typing.com/" class="link-button">Learn to Type</a>
+                    <a href="https://scratch.mit.edu/" class="link-button">Scratch Programming</a>
+                </div>
+            </div>
+
+            <!-- Lakota Language & Culture -->
+            <div class="category lakota">
+                <div class="category-header">🦅 Lakota Language</div>
+                <div class="links">
+                    <a href="https://www.lakhota.org/" class="link-button">Language Lessons</a>
+                    <a href="https://www.lakhota.org/ALPHABET/alphabet.htm" class="link-button">Alphabet with Audio</a>
+                    <a href="https://www.lakotadictionary.org/" class="link-button">Dictionary</a>
+                    <a href="https://americanindian.si.edu/nk360" class="link-button">Native Knowledge</a>
+                </div>
+            </div>
+
+            <!-- Math Help -->
+            <div class="category math">
+                <div class="category-header">🔢 Math Help</div>
+                <div class="links">
+                    <a href="https://www.khanacademy.org/math" class="link-button">Khan Academy Math</a>
+                    <a href="https://www.mathsisfun.com/" class="link-button">Math is Fun</a>
+                    <a href="https://www.coolmath.com/" class="link-button">Cool Math Games</a>
+                    <a href="https://www.mathplayground.com/" class="link-button">Math Playground</a>
+                </div>
+            </div>
+
+            <!-- Reading & Writing -->
+            <div class="category reading">
+                <div class="category-header">📖 Reading & Writing</div>
+                <div class="links">
+                    <a href="https://www.storylineonline.net/" class="link-button">Story Time</a>
+                    <a href="https://www.readwritethink.org/" class="link-button">Reading & Writing</a>
+                    <a href="https://www.starfall.com/" class="link-button">Learn to Read</a>
+                    <a href="https://www.gutenberg.org/" class="link-button">Free Books</a>
+                </div>
+            </div>
+
+            <!-- Science & Nature -->
+            <div class="category science">
+                <div class="category-header">🔬 Science & Nature</div>
+                <div class="links">
+                    <a href="https://www.khanacademy.org/science" class="link-button">Khan Science</a>
+                    <a href="https://kids.nationalgeographic.com/" class="link-button">Nat Geo Kids</a>
+                    <a href="https://www.nasa.gov/kidsclub/" class="link-button">NASA Kids Club</a>
+                    <a href="https://www.sciencekids.co.nz/" class="link-button">Science Kids</a>
+                </div>
+            </div>
+
+            <!-- History & Geography -->
+            <div class="category history">
+                <div class="category-header">🌍 History & Geography</div>
+                <div class="links">
+                    <a href="https://www.worldhistory.org/" class="link-button">World History</a>
+                    <a href="https://www.nationalgeographic.org/maps/" class="link-button">Maps</a>
+                    <a href="https://www.seterra.com/" class="link-button">Geography Games</a>
+                    <a href="https://www.history.com/" class="link-button">History Channel</a>
+                </div>
+            </div>
+
+            <!-- Art & Music -->
+            <div class="category art">
+                <div class="category-header">🎨 Art & Music</div>
+                <div class="links">
+                    <a href="https://artsandculture.google.com/" class="link-button">Google Arts</a>
+                    <a href="https://musiclab.chromeexperiments.com/" class="link-button">Music Lab</a>
+                    <a href="https://www.drawspace.com/" class="link-button">Learn to Draw</a>
+                    <a href="https://www.musictheory.net/" class="link-button">Music Theory</a>
+                </div>
+            </div>
+
+            <!-- Coding & Technology -->
+            <div class="category coding">
+                <div class="category-header">💻 Coding</div>
+                <div class="links">
+                    <a href="https://scratch.mit.edu/" class="link-button">Scratch</a>
+                    <a href="https://code.org/" class="link-button">Code.org</a>
+                    <a href="https://www.codecademy.com/" class="link-button">Codecademy</a>
+                    <a href="https://www.khanacademy.org/computing" class="link-button">Computer Science</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
